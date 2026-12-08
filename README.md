@@ -21,7 +21,7 @@ Jasmine Dickerson, Liz Dupree, Samantha Winoker
 - User Interface Design in Excel
 
 ## How to Run
-- Download the .xlsm file from /app
+- Download the .xlsm file from main
 - Open in Excel
 - Enable Macros
 - Click "Order Now"
